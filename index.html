@@ -10,17 +10,17 @@
     <title>별별 레이싱 · 몸으로 배우는 덧셈 놀이</title>
     <meta
       name="description"
-      content="팔을 들어 차를 움직이고, 빨간 별과 노란 별을 합쳐요. 혼자서도 둘이서도 즐기는 어린이 덧셈 레이싱."
+      content="몸을 기울여 차를 움직이고, 빨간 별과 노란 별을 합쳐요. 혼자서도 둘이서도 즐기는 어린이 덧셈 레이싱."
     />
     <meta property="og:title" content="별별 레이싱 · 몸으로 배우는 덧셈 놀이" />
     <meta
       property="og:description"
-      content="왼팔 번쩍, 오른팔 번쩍! 여섯 친구와 무지개 성까지 달려요."
+      content="왼쪽으로 쏙, 오른쪽으로 쏙! 여섯 친구와 무지개 성까지 달려요."
     />
     <meta property="og:image" content="https://byeongsopark.github.io/star-racing-play/art/cover.jpg" />
     <link rel="icon" href="art/sun.webp" />
     <link rel="preload" href="fonts/Jua.ttf" as="font" crossorigin />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=c3f3187d1b" />
   <meta property="og:url" content="https://byeongsopark.github.io/star-racing-play/" />
   </head>
   <body>
@@ -87,8 +87,10 @@
         <div class="poses">
           <div>
             <svg viewBox="0 0 80 70">
-              <circle cx="40" cy="12" r="9" />
-              <path d="M40 29V48M11 8L26 30H54L66 46M28 64L40 47L52 64" /></svg
+              <circle cx="23" cy="13" r="9" />
+              <path
+                d="M30 28L40 48M13 49L18 34L43 23L58 34M28 64L40 47L52 64"
+              /></svg
             >왼쪽
           </div>
           <div>
@@ -99,13 +101,16 @@
           </div>
           <div>
             <svg viewBox="0 0 80 70">
-              <circle cx="40" cy="12" r="9" />
-              <path d="M40 29V48M14 46L26 30H54L69 8M28 64L40 47L52 64" /></svg
+              <circle cx="57" cy="13" r="9" />
+              <path
+                d="M50 28L40 48M22 34L37 23L62 34L67 49M28 64L40 47L52 64"
+              /></svg
             >오른쪽
           </div>
         </div>
         <p>
-          한쪽 팔을 어깨보다 높이 들고 있어요. 두 팔을 내리면 가운데로 가요.
+          몸을 왼쪽이나 오른쪽으로 기울여요. 처음 선 자리에서 똑바로 서면
+          가운데로 가요.
         </p>
         <p>터치로 놀 때는 원하는 칸을 톡! 둘이 할 땐 화면을 반씩 나눠 써요.</p>
         <button id="got" class="primary">알겠어요</button>
@@ -131,13 +136,13 @@
           </button>
         </div>
         <button id="go" class="primary">
-          <svg><use href="#camera" /></svg>팔로 운전하기
+          <svg><use href="#camera" /></svg>몸으로 운전하기
         </button>
         <button id="touch">터치로 운전하기</button>
         <small>카메라 영상은 기기 안에서만 처리하고 저장하지 않아요.</small>
       </section>
       <section class="panel" id="check" hidden>
-        <h2>팔을 번쩍 들어 봐요!</h2>
+        <h2>똑바로 서서 잠깐 멈춰요!</h2>
         <canvas id="mirror" width="800" height="450"></canvas>
         <div id="signals"></div>
         <p role="status" id="status"></p>
@@ -168,6 +173,18 @@
       <button id="snd" aria-label="소리 끄기" aria-pressed="true">
         <svg><use href="#sound" /></svg>
       </button>
+      <button
+        id="center"
+        aria-label="가운데 다시 맞추기"
+        title="가운데 다시 맞추기"
+        hidden
+      >
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="7" />
+          <circle cx="12" cy="12" r="1" />
+          <path d="M12 1V5M12 19V23M1 12H5M19 12H23" />
+        </svg>
+      </button>
       <button id="full" aria-label="전체 화면">
         <svg><use href="#expand" /></svg>
       </button>
@@ -175,6 +192,6 @@
         <svg><use href="#house" /></svg>
       </button>
     </nav>
-    <script type="module" src="game.js"></script>
+    <script type="module" src="game.js?v=96c09a5f94"></script>
   </body>
 </html>
